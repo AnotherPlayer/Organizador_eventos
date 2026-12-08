@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta cálida principal (Warm Event Flow - Material 3) -->
+    <color name="primary_terracotta">#B5492F</color>
+    <color name="primary_dark">#95321A</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#FFDAD2</color>
+    <color name="on_primary_container">#3D0700</color>
+
+    <color name="secondary_orange">#F2A65A</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container_sand">#F6D7B0</color>
+    <color name="on_secondary_container">#3E2723</color>
+
+    <!-- Fondos y superficies -->
+    <color name="background_warm">#FFF8F0</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_variant_warm">#F5ECE5</color>
+    <color name="surface_container_low">#FFF1ED</color>
+    <color name="outline_warm">#DEC8B8</color>
+
+    <!-- Tipografía -->
+    <color name="text_primary">#3E2723</color>
+    <color name="text_secondary">#6D4C41</color>
+
+    <!-- Estados de evento (WCAG AA con texto blanco) -->
+    <color name="status_pending">#9A6A00</color>
+    <color name="status_completed">#5B7F2E</color>
+    <color name="status_postponed">#8D5A97</color>
+
+    <!-- Errores y utilidades -->
+    <color name="error_red">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home_24"
+        android:title="@string/bottom_home" />
+    <item
+        android:id="@+id/nav_query"
+        android:icon="@drawable/ic_manage_search_24"
+        android:title="@string/bottom_query" />
+    <item
+        android:id="@+id/dialog_exit"
+        android:icon="@drawable/ic_logout_24"
+        android:title="@string/bottom_exit" />
+</menu>

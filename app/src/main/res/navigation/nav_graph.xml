@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- 1. Pantalla de Inicio (Eventos de hoy + 4 días) -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.organizador_eventos.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_home_to_addEvent"
+            app:destination="@id/nav_add_event" />
+
+        <action
+            android:id="@+id/action_home_to_query"
+            app:destination="@id/nav_query" />
+
+        <action
+            android:id="@+id/action_home_to_calendar"
+            app:destination="@id/nav_calendar" />
+    </fragment>
+
+    <!-- 2. Añadir / Editar Evento -->
+    <fragment
+        android:id="@+id/nav_add_event"
+        android:name="com.example.organizador_eventos.ui.events.AddEventFragment"
+        android:label="@string/title_add_event"
+        tools:layout="@layout/fragment_add_event">
+        <argument
+            android:name="eventId"
+            android:defaultValue="-1L"
+            app:argType="long" />
+        <argument
+            android:name="selectedDateMillis"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <!-- 3. Consultar y Modificar Eventos -->
+    <fragment
+        android:id="@+id/nav_query"
+        android:name="com.example.organizador_eventos.ui.query.QueryEventsFragment"
+        android:label="@string/title_query"
+        tools:layout="@layout/fragment_query_events">
+
+        <action
+            android:id="@+id/action_query_to_editEvent"
+            app:destination="@id/nav_add_event" />
+    </fragment>
+
+    <!-- 4. Mostrar Calendario -->
+    <fragment
+        android:id="@+id/nav_calendar"
+        android:name="com.example.organizador_eventos.ui.calendar.CalendarFragment"
+        android:label="@string/title_calendar"
+        tools:layout="@layout/fragment_calendar">
+
+        <action
+            android:id="@+id/action_calendar_to_dayDetailsSheet"
+            app:destination="@id/sheet_day_events" />
+
+        <action
+            android:id="@+id/action_calendar_to_addEvent"
+            app:destination="@id/nav_add_event" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/sheet_day_events"
+        android:name="com.example.organizador_eventos.ui.calendar.DayEventsBottomSheet"
+        android:label="@string/title_calendar"
+        tools:layout="@layout/sheet_day_events">
+        <argument
+            android:name="dayEpochDay"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </dialog>
+
+    <!-- 5. Respaldo en la Nube -->
+    <fragment
+        android:id="@+id/nav_backup"
+        android:name="com.example.organizador_eventos.ui.backup.BackupRestoreFragment"
+        android:label="@string/title_backup"
+        tools:layout="@layout/fragment_backup_restore">
+        <argument
+            android:name="initialMode"
+            android:defaultValue="UPLOAD"
+            app:argType="string" />
+    </fragment>
+
+    <!-- 6. Restaurar desde la Nube -->
+    <fragment
+        android:id="@+id/nav_restore"
+        android:name="com.example.organizador_eventos.ui.backup.BackupRestoreFragment"
+        android:label="@string/title_restore"
+        tools:layout="@layout/fragment_backup_restore">
+        <argument
+            android:name="initialMode"
+            android:defaultValue="RESTORE"
+            app:argType="string" />
+    </fragment>
+
+    <!-- 7. Configuración -->
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.organizador_eventos.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- 8. Acerca de… -->
+    <fragment
+        android:id="@+id/nav_about"
+        android:name="com.example.organizador_eventos.ui.about.AboutFragment"
+        android:label="@string/title_about"
+        tools:layout="@layout/fragment_about" />
+
+    <!-- 9. Diálogo de Confirmación: Salir -->
+    <dialog
+        android:id="@+id/dialog_exit"
+        android:name="com.example.organizador_eventos.ui.dialogs.ExitConfirmationDialogFragment"
+        android:label="@string/title_exit"
+        tools:layout="@layout/dialog_confirm_exit" />
+
+</navigation>

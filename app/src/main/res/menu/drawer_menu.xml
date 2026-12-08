@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/group_primary"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_add_event"
+            android:icon="@drawable/ic_add_circle_outline_24"
+            android:title="@string/menu_add_event" />
+        <item
+            android:id="@+id/nav_query"
+            android:icon="@drawable/ic_manage_search_24"
+            android:title="@string/menu_query_events" />
+        <item
+            android:id="@+id/nav_calendar"
+            android:icon="@drawable/ic_calendar_month_24"
+            android:title="@string/menu_show_calendar" />
+    </group>
+
+    <group
+        android:id="@+id/group_cloud"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_backup"
+            android:icon="@drawable/ic_cloud_upload_24"
+            android:title="@string/menu_backup_cloud" />
+        <item
+            android:id="@+id/nav_restore"
+            android:icon="@drawable/ic_cloud_download_24"
+            android:title="@string/menu_restore_cloud" />
+    </group>
+
+    <group
+        android:id="@+id/group_system"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings_24"
+            android:title="@string/menu_settings" />
+        <item
+            android:id="@+id/nav_about"
+            android:icon="@drawable/ic_info_outline_24"
+            android:title="@string/menu_about" />
+        <item
+            android:id="@+id/dialog_exit"
+            android:checkable="false"
+            android:icon="@drawable/ic_logout_24"
+            android:title="@string/menu_exit" />
+    </group>
+
+</menu>

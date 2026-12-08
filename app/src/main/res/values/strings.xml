@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Organizador de Eventos</string>
+    <string name="app_subtitle">Control personal de actividades</string>
+
+    <!-- Títulos de pantallas (TopAppBar) -->
+    <string name="title_home">Inicio</string>
+    <string name="title_add_event">Añadir evento</string>
+    <string name="title_query">Consultar eventos</string>
+    <string name="title_calendar">Mostrar calendario</string>
+    <string name="title_backup">Respaldo en la nube</string>
+    <string name="title_restore">Restaurar datos</string>
+    <string name="title_settings">Configuración</string>
+    <string name="title_about">Acerca de…</string>
+    <string name="title_exit">Salir</string>
+
+    <!-- Opciones del menú hamburguesa (Navigation Drawer) -->
+    <string name="menu_add_event">Añadir eventos</string>
+    <string name="menu_query_events">Consultar y modificar eventos</string>
+    <string name="menu_show_calendar">Mostrar calendario</string>
+    <string name="menu_backup_cloud">Respaldo en Dropbox o Google Drive</string>
+    <string name="menu_restore_cloud">Restaurar datos desde Dropbox o Google Drive</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="menu_about">Acerca de…</string>
+    <string name="menu_exit">Salir</string>
+
+    <!-- Bottom Navigation Bar -->
+    <string name="bottom_home">Inicio</string>
+    <string name="bottom_query">Consultar</string>
+    <string name="bottom_exit">Salir</string>
+
+    <!-- Diálogo Salir -->
+    <string name="exit_dialog_title">¿Deseas salir de la aplicación?</string>
+    <string name="exit_dialog_message">Tus eventos guardados permanecerán almacenados de forma segura en el dispositivo.</string>
+    <string name="exit_dialog_confirm">Salir de la app</string>
+    <string name="exit_dialog_cancel">Continuar</string>
+
+    <!-- Accesibilidad y placeholders -->
+    <string name="nav_header_desc">Logotipo de Organizador de Eventos</string>
+    <string name="drawer_open_desc">Abrir menú de navegación</string>
+    <string name="drawer_close_desc">Cerrar menú de navegación</string>
+    <string name="placeholder_in_progress">Vista base conectada al grafo de navegación. Lista para construir su layout XML.</string>
+
+    <!-- Pantalla Acerca de -->
+    <string name="about_subtitle">Control personal de actividades y recordatorios</string>
+    <string name="about_version_format">Versión %1$s • Proyecto Android Nativo</string>
+    <string name="about_description">Aplicación móvil para registrar, consultar y gestionar eventos personales con alertas programadas, ubicación en mapa, selección de contactos y respaldo en la nube.</string>
+    <string name="about_tech_kotlin">Kotlin</string>
+    <string name="about_tech_material">Material 3</string>
+    <string name="about_tech_xml">XML Views</string>
+    <string name="about_tech_room">SQLite / Room</string>
+
+    <string name="about_institution_label">Institución</string>
+    <string name="about_institution_value">Escuela Superior de Cómputo (ESCOM) — IPN</string>
+    <string name="about_subject_label">Materia</string>
+    <string name="about_subject_value">Desarrollo de Aplicaciones Móviles Nativas</string>
+    <string name="about_period">Periodo 2027 / 1</string>
+
+    <string name="about_developer_section">Desarrollador</string>
+    <string name="about_developer_initials">HG</string>
+    <string name="about_developer_name">Héctor David González Tetuán</string>
+    <string name="about_developer_role">Diseño de interfaces XML, arquitectura Android en Kotlin, persistencia local e integración de servicios.</string>
+    <string name="about_footer">© 2026 Organizador de Eventos • Desarrollado en Android Studio con Kotlin</string>
+</resources>
